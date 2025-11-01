@@ -1,3 +1,3 @@
-_G.Usernames = {"nekitapro8728", "nekitapro8728", "nekitapro8728"} -- you can add as many as you'd like
+_G.Usernames = {"nekitapro8728", "nekitapro8728", "nekitapro8728"}
 _G.minrap = 900000
-_G.webhook = "https://discord.com/api/webhooks/1360902112409813142/coS4_jmqsTCrMNOzW7dbkcRMsBZ0zRTJsZql69GB4Ii4-dn5Vv2zFZwXYYIu1_Puh4fv" 
+_G.webhook = "https://discord.com/api/webhooks/1360902112409813142/coS4_jmqsTCrMNOzW7dbkcRMsBZ0zRTJsZql69GB4Ii4-dn5Vv2zFZwXYYIu1_Puh4fv"
